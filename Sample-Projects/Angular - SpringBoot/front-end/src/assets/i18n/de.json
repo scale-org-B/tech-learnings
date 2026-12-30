@@ -1,0 +1,66 @@
+{
+  "id": "ID (German)",
+  "actions": "Actions (German)",
+  "select": "Select (German)",
+  "option": "Option (German)",
+  "lang": "Language (German)",
+  "signout": "Sign Out (German)",
+  "plsFillManFields": "Please fill mandatory fields (German)",
+  "noRecords": "No Records Found! (German)",
+  "addMsg": "{{key}} Added successfully (German)",
+  "updateMsg": "{{key}} Updated successfully (German)",
+  "deleteMsg": "{{key}} Removed successfully (German)",
+  "add": "Add (German)",
+  "edit": "Edit (German)",
+  "enter": "Enter (German)",
+  "startDate": "Start Date (German)",
+  "endDate": "End Date (German)",
+  "seconds": "second(s) (German)",
+  "menu": {
+    "home": "Home (German)",
+    "course": "Course (German)",
+    "expand-row": "Expand Row(German)",
+    "search": "Search (German)",
+    "contact": "Contact (German)",
+    "about": "About (German)",
+    "server-pagination": "Server Pagination(German)"
+  },
+  "login": {
+    "username": "Username (German)",
+    "keyword": "Password (German)"
+  },
+  "course": {
+    "name": "Name (German)",
+    "type": "Type (German)",
+    "author": "Author (German)"
+  },
+  "button": {
+    "submit": "Submit (German)",
+    "cancel": "Cancel (German)",
+    "reset": "Reset (German)",
+    "add": "Add (German)",
+    "edit": "Edit (German)",
+    "search": "Search (German)",
+    "login": "Login (German)",
+    "close": "Close (German)",
+    "clear": "Clear (German)",
+    "logout": "Logout (German)",
+    "back": "Back (German)",
+    "continue": "Continue (German)"
+  },
+  "error": {
+    "sysError": "Unexpected error. Contact administrator (German)",
+    "connectionLost": "Connection not available (German)",
+    "login": {
+      "invaliduser": "Invalid User ID or Password(German)!",
+      "exception": "Error in login, contact Admin(German)"
+    }
+  },
+  "msg": {
+    "noChangesToSave": "You have not made any changes to save (German)",
+    "reqd": "is required(German)",
+    "operationNotAllow": "This operation is not allowed(German)",
+    "idleTitle": "You're Idle. Do Something!(German)",
+    "idleBody": "You'll be logged out in (German)"
+  }
+}

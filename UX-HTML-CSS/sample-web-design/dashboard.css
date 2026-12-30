@@ -1,0 +1,59 @@
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  display: block;
+}
+
+.menu-nav {
+  display: block;
+  height: 100%;
+  background: transparent;
+  text-align: right;
+  list-style-type: none;
+}
+
+.menu-nav_item {
+  display: inline;
+  padding-right: 1.5rem;
+  transition: all 0.5s ease-in-out;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma;
+  background-color: rgb(52, 235, 229);
+}
+
+.menu-nav_item {
+  font-variant: small-caps;
+}
+
+.menu-nav_item.active > a {
+  color: #ff652f;
+}
+
+.nav_link {
+  text-decoration: none;
+}
+
+footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: #20416c;
+  color: white;
+  padding: 5px 20px;
+  text-align: center;
+  height: 50px;
+}
+
+footer > a {
+  color: white;
+  padding-left: 20px;
+}
+
+footer > i {
+  font-size: 24px;
+}

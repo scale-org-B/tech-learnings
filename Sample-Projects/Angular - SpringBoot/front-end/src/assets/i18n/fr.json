@@ -1,0 +1,66 @@
+{
+  "id": "ID (French)",
+  "actions": "Actions (French)",
+  "select": "Select (French)",
+  "option": "Option (French)",
+  "lang": "Language (French)",
+  "signout": "Sign Out (French)",
+  "plsFillManFields": "Please fill mandatory fields (French)",
+  "noRecords": "No Records Found! (French)",
+  "addMsg": "{{key}} Added successfully (French)",
+  "updateMsg": "{{key}} Updated successfully (French)",
+  "deleteMsg": "{{key}} Removed successfully (French)",
+  "add": "Add (French)",
+  "edit": "Edit (French)",
+  "enter": "Enter (French)",
+  "startDate": "Start Date (French)",
+  "endDate": "End Date (French)",
+  "seconds": "second(s) (French)",
+  "menu": {
+    "home": "Home (French)",
+    "course": "Course (French)",
+    "expand-row": "Expand Row(French)",
+    "search": "Search (French)",
+    "contact": "Contact (French)",
+    "about": "About (French)",
+    "server-pagination": "Server Pagination(French)"
+  },
+  "login": {
+    "username": "Username (French)",
+    "keyword": "Password (French)"
+  },
+  "course": {
+    "name": "Name (French)",
+    "type": "Type (French)",
+    "author": "Author (French)"
+  },
+  "button": {
+    "submit": "Submit (French)",
+    "cancel": "Cancel (French)",
+    "reset": "Reset (French)",
+    "add": "Add (French)",
+    "edit": "Edit (French)",
+    "search": "Search (French)",
+    "login": "Login (French)",
+    "close": "Close (French)",
+    "clear": "Clear (French)",
+    "logout": "Logout (French)",
+    "back": "Back (French)",
+    "continue": "Continue (French)"
+  },
+  "error": {
+    "sysError": "Unexpected error. Contact administrator (French)",
+    "connectionLost": "Connection not available (French)",
+    "login": {
+      "invaliduser": "Invalid User ID or Password(French)!",
+      "exception": "Error in login, contact Admin(French)"
+    }
+  },
+  "msg": {
+    "noChangesToSave": "You have not made any changes to save (French)",
+    "reqd": "is required(French)",
+    "operationNotAllow": "This operation is not allowed(French)",
+    "idleTitle": "You're Idle. Do Something!(French)",
+    "idleBody": "You'll be logged out in (French)"
+  }
+}
